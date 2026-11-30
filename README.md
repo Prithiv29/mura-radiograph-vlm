@@ -110,10 +110,4 @@ The original system re-examined here: R. S. Renjith, S. Sumathi, R. Packiaraj an
 system for automated abnormality detection and clinical report generation*, ICCCES 2026, doi:10.1109/ICCCES62661.2026.11436467.
 
 ## Authors
-
-* Sumathi S, Dept. of Information Technology, St. Joseph's College of Engineering, Chennai, India
 * Prithiv Narayanan A, Dept. of Computer Science and Engineering, St. Joseph's Institute of Technology, Chennai, India
-
-## License
-
-Add a license of your choice before publishing (for example MIT for the code). It does not cover MURA, whose terms come from Stanford.
