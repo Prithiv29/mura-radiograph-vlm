@@ -1,0 +1,65 @@
+# ---------- secrets and credentials (never commit) ----------
+.env
+.env.*
+*.env
+kaggle.json
+.kaggle/
+.huggingface/
+hf_token*
+*token*.txt
+secrets*
+credentials*.json
+*.pem
+*.key
+
+# ---------- licensed / patient data (MURA terms: no redistribution) ----------
+data/
+mura/
+MURA*/
+mura256/
+examples/
+reports/
+*.npy
+*.npz
+*.dcm
+*.png
+*.jpg
+*.jpeg
+*.tif
+*.tiff
+# the one figure the README shows; it contains 8 MURA radiographs.
+# Delete this line before making the repo public unless Stanford's terms allow it.
+!figures/gradcampp_examples.png
+
+# ---------- model weights and large outputs ----------
+*.pt
+*.pth
+*.ckpt
+*.safetensors
+*.bin
+*.onnx
+*.zip
+*.tar
+*.tar.gz
+
+# ---------- derived files with study / patient identifiers ----------
+*.csv
+splits.csv
+test_probs_*.csv
+# result tables live in results/*.md, which stay tracked
+
+# ---------- logs, caches, editors, OS files ----------
+*.log
+wandb/
+runs/
+lightning_logs/
+.cache/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+venv/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,16 @@
+# Versions were not pinned in the Kaggle runs; pin the ones you test with.
+torch
+torchvision
+timm
+numpy
+pandas
+scipy
+scikit-learn
+pillow
+matplotlib
+grad-cam
+transformers
+accelerate
+sentencepiece
+sacrebleu
+gradio
